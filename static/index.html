@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>X AUDIO CONVERTER</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div class="brand-mark">X</div><div><span class="eyebrow">AUDIO TOOL</span><h1>X AUDIO <b>CONVERTER</b></h1></div><span class="pill">ONLINE CONVERTER</span></header>
+    <section class="intro"><p class="eyebrow purple">SIMPLE. FAST. CONTROLLED.</p><h2>Tu audio,<br><span>a tu manera.</span></h2><p class="muted">Ajustá la velocidad y la ganancia. Escuchá el resultado y exportalo en formato OGG.</p></section>
+    <section class="panel">
+      <label class="section-label">01 / CARGAR AUDIO</label>
+      <label class="dropzone" id="dropzone"><input id="file" type="file" accept=".mp3,.wav,.m4a,.flac,.ogg,.aac,audio/*"><span class="upload-icon">＋</span><strong id="fileTitle">Soltá tu audio acá</strong><span class="muted small" id="fileInfo">o hacé clic para buscar un archivo · MP3, WAV, M4A, FLAC, OGG, AAC</span></label>
+      <div class="controls">
+        <div class="control"><div class="control-head"><label for="speed">VELOCIDAD</label><output id="speedValue">1.0x</output></div><input id="speed" type="range" min="1" max="2.7" step=".1" value="1"><div class="range-labels"><span>1.0x</span><span>2.7x</span></div></div>
+        <div class="control"><div class="control-head"><label for="gain">GANANCIA</label><output id="gainValue">0 dB</output></div><input id="gain" type="range" min="-12" max="6" step="1" value="0"><div class="range-labels"><span>-12 dB</span><span>+6 dB</span></div></div>
+      </div>
+      <button id="convert" class="primary" disabled>CONVERTIR A OGG <span>↗</span></button>
+      <p id="status" class="status" aria-live="polite">Elegí un archivo para comenzar.</p>
+      <div id="result" class="result" hidden><label class="section-label">02 / VISTA PREVIA</label><audio id="preview" controls></audio><a id="download" class="download" download="X_Audio_Converter.ogg">DESCARGAR OGG ↓</a></div>
+    </section>
+    <footer><span>X AUDIO CONVERTER</span><span>OUTPUT FORMAT · OGG / MAX 20 MB</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
